@@ -1,0 +1,1 @@
+Welcome to the Homework-Server wiki! It's work in progress! This wiki is mainly for the explanation of the website, the pull request howto and the rules for making pull requests.
